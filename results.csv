@@ -1,0 +1,121 @@
+grid_size,obstacle_density,seed,algorithm,path_found,path_length,expanded_nodes,elapsed_ms
+30,0.1,202600,Dijkstra,True,58,814,0.933600
+30,0.1,202600,A* Manhattan,True,58,789,0.867100
+30,0.1,202600,A* Euclidean,True,58,809,0.912600
+30,0.1,202601,Dijkstra,True,58,787,0.827100
+30,0.1,202601,A* Manhattan,True,58,588,0.657000
+30,0.1,202601,A* Euclidean,True,58,738,0.851200
+30,0.1,202602,Dijkstra,True,58,815,0.839700
+30,0.1,202602,A* Manhattan,True,58,702,0.783400
+30,0.1,202602,A* Euclidean,True,58,784,0.886400
+30,0.1,202603,Dijkstra,True,58,804,0.822900
+30,0.1,202603,A* Manhattan,True,58,761,0.831500
+30,0.1,202603,A* Euclidean,True,58,791,0.884100
+30,0.1,202604,Dijkstra,True,58,816,0.840300
+30,0.1,202604,A* Manhattan,True,58,667,0.743500
+30,0.1,202604,A* Euclidean,True,58,774,0.876600
+30,0.1,202605,Dijkstra,True,58,818,0.834300
+30,0.1,202605,A* Manhattan,True,58,671,0.750100
+30,0.1,202605,A* Euclidean,True,58,792,0.889300
+30,0.1,202606,Dijkstra,True,58,801,0.821000
+30,0.1,202606,A* Manhattan,True,58,531,0.594400
+30,0.1,202606,A* Euclidean,True,58,738,0.835500
+30,0.1,202607,Dijkstra,True,58,817,0.842800
+30,0.1,202607,A* Manhattan,True,58,714,0.797300
+30,0.1,202607,A* Euclidean,True,58,792,0.944600
+30,0.1,202608,Dijkstra,True,58,810,0.821900
+30,0.1,202608,A* Manhattan,True,58,711,0.779000
+30,0.1,202608,A* Euclidean,True,58,784,0.871000
+30,0.1,202609,Dijkstra,True,58,808,0.820900
+30,0.1,202609,A* Manhattan,True,58,726,0.791700
+30,0.1,202609,A* Euclidean,True,58,780,0.871500
+30,0.2,202600,Dijkstra,True,58,728,0.747100
+30,0.2,202600,A* Manhattan,True,58,516,0.575100
+30,0.2,202600,A* Euclidean,True,58,663,0.759000
+30,0.2,202601,Dijkstra,True,58,702,0.720600
+30,0.2,202601,A* Manhattan,True,58,339,0.389300
+30,0.2,202601,A* Euclidean,True,58,594,0.670800
+30,0.2,202602,Dijkstra,True,58,723,0.741400
+30,0.2,202602,A* Manhattan,True,58,509,0.576300
+30,0.2,202602,A* Euclidean,True,58,660,0.741800
+30,0.2,202603,Dijkstra,True,58,715,0.728900
+30,0.2,202603,A* Manhattan,True,58,539,0.604600
+30,0.2,202603,A* Euclidean,True,58,651,0.744300
+30,0.2,202604,Dijkstra,False,,1,0.001200
+30,0.2,202604,A* Manhattan,False,,1,0.001100
+30,0.2,202604,A* Euclidean,False,,1,0.000900
+30,0.2,202605,Dijkstra,False,,1,0.000800
+30,0.2,202605,A* Manhattan,False,,1,0.000800
+30,0.2,202605,A* Euclidean,False,,1,0.000900
+30,0.2,202606,Dijkstra,False,,1,0.000800
+30,0.2,202606,A* Manhattan,False,,1,0.000900
+30,0.2,202606,A* Euclidean,False,,1,0.000900
+30,0.2,202607,Dijkstra,True,58,741,0.761900
+30,0.2,202607,A* Manhattan,True,58,472,0.526900
+30,0.2,202607,A* Euclidean,True,58,663,0.818800
+30,0.2,202608,Dijkstra,True,58,707,0.733600
+30,0.2,202608,A* Manhattan,True,58,444,0.501000
+30,0.2,202608,A* Euclidean,True,58,641,0.723400
+30,0.2,202609,Dijkstra,True,58,729,0.756500
+30,0.2,202609,A* Manhattan,True,58,529,0.594600
+30,0.2,202609,A* Euclidean,True,58,652,0.738400
+30,0.3,202600,Dijkstra,False,,9,0.008600
+30,0.3,202600,A* Manhattan,False,,9,0.008600
+30,0.3,202600,A* Euclidean,False,,9,0.008400
+30,0.3,202601,Dijkstra,True,60,585,0.594400
+30,0.3,202601,A* Manhattan,True,60,204,0.236100
+30,0.3,202601,A* Euclidean,True,60,407,0.458700
+30,0.3,202602,Dijkstra,False,,587,0.601200
+30,0.3,202602,A* Manhattan,False,,587,0.639500
+30,0.3,202602,A* Euclidean,False,,587,0.645200
+30,0.3,202603,Dijkstra,True,58,626,0.638800
+30,0.3,202603,A* Manhattan,True,58,357,0.413400
+30,0.3,202603,A* Euclidean,True,58,508,0.573500
+30,0.3,202604,Dijkstra,False,,1,0.000900
+30,0.3,202604,A* Manhattan,False,,1,0.000900
+30,0.3,202604,A* Euclidean,False,,1,0.000900
+30,0.3,202605,Dijkstra,False,,1,0.000800
+30,0.3,202605,A* Manhattan,False,,1,0.000900
+30,0.3,202605,A* Euclidean,False,,1,0.000800
+30,0.3,202606,Dijkstra,False,,1,0.000800
+30,0.3,202606,A* Manhattan,False,,1,0.000900
+30,0.3,202606,A* Euclidean,False,,1,0.000800
+30,0.3,202607,Dijkstra,True,58,649,0.662500
+30,0.3,202607,A* Manhattan,True,58,333,0.403500
+30,0.3,202607,A* Euclidean,True,58,539,0.612600
+30,0.3,202608,Dijkstra,False,,628,0.644200
+30,0.3,202608,A* Manhattan,False,,628,0.703300
+30,0.3,202608,A* Euclidean,False,,628,0.696700
+30,0.3,202609,Dijkstra,True,58,592,0.603200
+30,0.3,202609,A* Manhattan,True,58,302,0.348400
+30,0.3,202609,A* Euclidean,True,58,463,0.526000
+30,0.4,202600,Dijkstra,False,,8,0.007200
+30,0.4,202600,A* Manhattan,False,,8,0.007300
+30,0.4,202600,A* Euclidean,False,,8,0.007300
+30,0.4,202601,Dijkstra,False,,6,0.008200
+30,0.4,202601,A* Manhattan,False,,6,0.005400
+30,0.4,202601,A* Euclidean,False,,6,0.005500
+30,0.4,202602,Dijkstra,False,,473,0.464800
+30,0.4,202602,A* Manhattan,False,,473,0.501500
+30,0.4,202602,A* Euclidean,False,,473,0.504200
+30,0.4,202603,Dijkstra,False,,112,0.111100
+30,0.4,202603,A* Manhattan,False,,112,0.115200
+30,0.4,202603,A* Euclidean,False,,112,0.116500
+30,0.4,202604,Dijkstra,False,,1,0.000800
+30,0.4,202604,A* Manhattan,False,,1,0.000800
+30,0.4,202604,A* Euclidean,False,,1,0.000800
+30,0.4,202605,Dijkstra,False,,1,0.000800
+30,0.4,202605,A* Manhattan,False,,1,0.000900
+30,0.4,202605,A* Euclidean,False,,1,0.000800
+30,0.4,202606,Dijkstra,False,,1,0.000800
+30,0.4,202606,A* Manhattan,False,,1,0.000800
+30,0.4,202606,A* Euclidean,False,,1,0.000800
+30,0.4,202607,Dijkstra,False,,47,0.044800
+30,0.4,202607,A* Manhattan,False,,47,0.046400
+30,0.4,202607,A* Euclidean,False,,47,0.048000
+30,0.4,202608,Dijkstra,False,,430,0.417000
+30,0.4,202608,A* Manhattan,False,,430,0.453500
+30,0.4,202608,A* Euclidean,False,,430,0.460200
+30,0.4,202609,Dijkstra,False,,2,0.001800
+30,0.4,202609,A* Manhattan,False,,2,0.001900
+30,0.4,202609,A* Euclidean,False,,2,0.001700

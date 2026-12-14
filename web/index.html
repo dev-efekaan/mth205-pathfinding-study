@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3f6fb">
+  <title>Yol Bulma Laboratuvarı</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand-mark" aria-hidden="true">↗</div>
+      <div class="brand-copy">
+        <p class="eyebrow" data-i18n="course">MTH205 · Ayrık Matematik</p>
+        <h1 data-i18n="title">Yol Bulma Laboratuvarı</h1>
+        <p class="subtitle" data-i18n="subtitle">Dijkstra ve A* aynı haritada nasıl arama yapıyor? Keşfet.</p>
+      </div>
+      <button id="languageButton" class="language-button" type="button" aria-label="Switch language">EN</button>
+    </header>
+
+    <section class="steps" aria-label="Kullanım adımları">
+      <article class="step-card"><span class="step-number">1</span><div><strong data-i18n="step1">Haritayı ayarla</strong><p data-i18n="step1d">Engel yoğunluğunu seç veya karelere tıklayarak düzenle.</p></div></article>
+      <article class="step-card"><span class="step-number">2</span><div><strong data-i18n="step2">Algoritmayı seç</strong><p data-i18n="step2d">Dijkstra ya da A* sezgisellerinden birini dene.</p></div></article>
+      <article class="step-card"><span class="step-number">3</span><div><strong data-i18n="step3">Aramayı izle</strong><p data-i18n="step3d">Yol bul veya aynı haritada sonuçları karşılaştır.</p></div></article>
+    </section>
+
+    <section class="toolbar" aria-label="Deney ayarları">
+      <label class="control algorithm-control"><span data-i18n="algorithm">Algoritma</span>
+        <select id="algorithm">
+          <option value="dijkstra">Dijkstra</option>
+          <option value="manhattan" selected>A* · Manhattan</option>
+          <option value="euclidean">A* · Euclidean</option>
+        </select>
+      </label>
+      <label class="control density-control"><span><span data-i18n="density">Engel yoğunluğu</span> <b id="densityValue">20%</b></span>
+        <input id="density" type="range" min="5" max="45" step="5" value="20">
+      </label>
+      <label class="control seed-control"><span data-i18n="seed">Harita kodu</span>
+        <input id="seed" type="number" min="0" max="99999999" value="202600">
+      </label>
+      <div class="toolbar-actions">
+        <button id="newMap" class="button button-soft" type="button"><span aria-hidden="true">↻</span> <span data-i18n="newMap">Yeni harita</span></button>
+        <button id="solve" class="button button-primary" type="button"><span aria-hidden="true">▶</span> <span data-i18n="findPath">Yol bul</span></button>
+        <button id="compare" class="button button-outline" type="button"><span aria-hidden="true">⇄</span> <span data-i18n="compare">Karşılaştır</span></button>
+        <button id="stop" class="button button-stop" type="button" hidden><span data-i18n="stop">Durdur</span></button>
+      </div>
+    </section>
+
+    <section class="workspace">
+      <article class="map-card card">
+        <div class="card-heading">
+          <div><h2 data-i18n="map">Harita</h2><p id="mapCaption" data-i18n="mapCaption">Başlangıçtan hedefe giden yolu ara.</p></div>
+          <span class="map-size">30 × 30</span>
+        </div>
+        <div class="canvas-frame"><canvas id="grid" aria-label="Pathfinding grid"></canvas></div>
+        <div class="map-note"><span class="note-icon">✦</span><span data-i18n="editHint">Haritayı elle değiştirmek için boş karelere veya engellere tıkla.</span></div>
+      </article>
+
+      <aside class="side-column">
+        <article class="card explanation-card">
+          <div class="section-kicker"><span class="sparkle">✦</span><span data-i18n="aboutAlgorithm">Algoritma hakkında</span></div>
+          <h2 id="algorithmTitle">A* · Manhattan</h2>
+          <p id="algorithmDescription" class="body-copy"></p>
+        </article>
+
+        <article class="card results-card">
+          <div class="result-head"><div><div class="section-kicker" data-i18n="searchStatus">Arama durumu</div><p id="status" class="status-text" aria-live="polite"></p></div><span id="statusDot" class="status-dot"></span></div>
+          <div class="progress-track" aria-hidden="true"><span id="progress"></span></div>
+          <div class="metric-grid">
+            <div class="metric"><span data-i18n="pathLength">Yol uzunluğu</span><strong id="lengthValue">—</strong><small data-i18n="pathLengthHelp">Başlangıçtan hedefe adım</small></div>
+            <div class="metric"><span data-i18n="expandedCells">İncelenen hücre</span><strong id="expandedValue">—</strong><small data-i18n="expandedHelp">Arama sırasında kontrol edilenler</small></div>
+            <div class="metric metric-wide"><span data-i18n="elapsedTime">Hesaplama süresi</span><strong id="timeValue">—</strong><small data-i18n="elapsedHelp">Bu bilgisayardaki çalışma süresi</small></div>
+          </div>
+        </article>
+
+        <article class="card compare-card">
+          <div class="compare-title"><div><div class="section-kicker" data-i18n="sameMap">Aynı haritada karşılaştırma</div><p data-i18n="compareHelp">Üç yöntem de aynı başlangıç, hedef ve engelleri kullanır.</p></div><span class="compare-icon">⇄</span></div>
+          <div id="comparisonResults" class="comparison-results"><p class="empty-compare" data-i18n="compareEmpty">Karşılaştır düğmesine basınca sonuçlar burada görünür.</p></div>
+        </article>
+      </aside>
+    </section>
+
+    <footer class="legend-card card">
+      <div class="legend-title" data-i18n="legend">Renklerin anlamı</div>
+      <div class="legend-items">
+        <span><i class="swatch swatch-start"></i><span data-i18n="start">Başlangıç</span></span>
+        <span><i class="swatch swatch-goal"></i><span data-i18n="goal">Hedef</span></span>
+        <span><i class="swatch swatch-wall"></i><span data-i18n="obstacle">Engel · geçilemez</span></span>
+        <span><i class="swatch swatch-visited"></i><span data-i18n="visited">İncelenen alan</span></span>
+        <span><i class="swatch swatch-path"></i><span data-i18n="shortestPath">Bulunan yol</span></span>
+      </div>
+      <div class="movement-note"><span data-i18n="movement">Hareket: yukarı · aşağı · sağ · sol</span> <b data-i18n="stepCost">Her adımın maliyeti 1</b></div>
+    </footer>
+    <p class="project-credit" data-i18n="projectCredit">Proje çalışması · Dijkstra ve A* algoritmalarının karşılaştırılması</p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
